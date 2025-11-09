@@ -1,0 +1,93 @@
+<nav id="sidebar" class="sidebar js-sidebar">
+  <div class="sidebar-content js-simplebar d-flex flex-column">
+    <!-- Brand Logo -->
+    <a class="sidebar-brand" routerLink="/">
+      <span class="align-middle">
+        <img src="assets/img/Logo.png" class="img-fluid" alt="Logo">
+      </span>
+    </a>
+
+    <!-- Sidebar Navigation -->
+    <ul class="sidebar-nav flex-grow-1">
+      <li class="sidebar-item active">
+        <a class="sidebar-link" routerLink="/dashboard">
+          <i class="align-middle" data-feather="sliders"></i>
+          <span class="align-middle">Dashboard</span>
+        </a>
+      </li>
+
+      <li class="sidebar-item">
+        <a class="sidebar-link" routerLink="/analytics">
+          <i class="align-middle" data-feather="bar-chart-2"></i>
+          <span class="align-middle">Analytics</span>
+        </a>
+      </li>
+
+      <li class="sidebar-item">
+        <a class="sidebar-link" routerLink="/wallet">
+          <i class="align-middle" data-feather="credit-card"></i>
+          <span class="align-middle">My Wallet</span>
+        </a>
+      </li>
+
+      <li class="sidebar-item">
+        <a class="sidebar-link" routerLink="/account">
+          <i class="align-middle" data-feather="user"></i>
+          <span class="align-middle">Account</span>
+        </a>
+      </li>
+
+      <li class="sidebar-item">
+        <a class="sidebar-link" routerLink="/settings">
+          <i class="align-middle" data-feather="settings"></i>
+          <span class="align-middle">Settings</span>
+        </a>
+      </li>
+
+      <li><hr></li>
+
+      <li class="sidebar-item">
+        <a class="sidebar-link" routerLink="/security">
+          <i class="align-middle" data-feather="lock"></i>
+          <span class="align-middle">Security</span>
+        </a>
+      </li>
+
+      <li class="sidebar-item">
+        <a class="sidebar-link" routerLink="/help">
+          <i class="align-middle" data-feather="help-circle"></i>
+          <span class="align-middle">Help Center</span>
+        </a>
+      </li>
+
+      <li class="sidebar-item">
+        <a class="sidebar-link" routerLink="/dark-mode">
+          <i class="align-middle" data-feather="moon"></i>
+          <span class="align-middle">Dark Mode</span>
+        </a>
+      </li>
+    </ul>
+
+    <!-- 👇 User Profile (Fixed at Bottom) -->
+    <div class="sidebar-footer mt-auto p-3 border-top">
+      <div class="d-flex align-items-center">
+        <img src="assets/img/avatar.jpg" class="avatar img-fluid rounded me-2" alt="User" width="40" height="40">
+        <div class="flex-grow-1">
+          <span class="fw-semibold d-block text-dark">Charles Hall</span>
+          <small class="text-muted">UI/UX Designer</small>
+        </div>
+        <div class="dropdown ms-auto">
+          <a href="#" class="text-muted" data-bs-toggle="dropdown">
+            <i data-feather="more-vertical"></i>
+          </a>
+          <div class="dropdown-menu dropdown-menu-end">
+            <a class="dropdown-item" routerLink="/profile">Profile</a>
+            <a class="dropdown-item" routerLink="/settings">Settings</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item text-danger" href="#">Logout</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>

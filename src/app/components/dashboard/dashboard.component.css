@@ -1,0 +1,68 @@
+.balance-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  padding: 1rem;
+
+  .icon-wrapper {
+    width: 45px;
+    height: 45px;
+    background-color: #fff3e6; /* light orange background */
+  }
+
+  .icon-img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .card-body {
+    padding: 1rem !important;
+  }
+
+  h2 {
+    color: #212529;
+    font-size: 1.75rem;
+  }
+
+  h6 {
+    font-size: 0.95rem;
+  }
+
+  .badge {
+    font-size: 0.8rem;
+  }
+  .bg-success{
+    background-color: #E5FFF1 !important;
+    color: #00AE4E !important;
+  }
+
+  .bg-danger{
+    background-color: #FFEEEE !important;
+    color: #F83C3F !important;
+  }
+
+  .icon-wrapper2 {
+    width: 45px;
+    height: 45px;
+    background-color: #FFDFF6; /* light orange background */
+  }
+  .icon-wrapper3 {
+    width: 45px;
+    height: 45px;
+    background-color: #DDFFE7; /* light orange background */
+  }
+  .icon-wrapper4 {
+    width: 45px;
+    height: 45px;
+    background-color: #FFEBEA; /* light orange background */
+  }
+
+  button.btn-link {
+  line-height: 1;
+  i {
+    font-size: 1.2rem;
+    opacity: 0.7;
+  }
+}
+
+}

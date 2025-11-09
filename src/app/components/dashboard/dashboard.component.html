@@ -1,0 +1,198 @@
+<main class="content">
+				<div class="container-fluid p-0">
+
+					<h1 class="h3 mb-3"><strong>Analytics</strong> Dashboard</h1>
+
+					<div class="row">
+						<div class="col-xl-12 col-xxl-12 d-flex">
+							<div class="w-100">
+								<div class="row">
+									<div class="col-sm-3">
+										<div class="card balance-card shadow-sm border-0 rounded-4">
+												<div class="card-body">
+													<!-- Top Row: Icon + Menu -->
+													<div class="d-flex justify-content-between align-items-start mb-3">
+													<div class="icon-wrapper bg-light-orange rounded-circle d-flex align-items-center justify-content-center">
+														<img src="assets/img/icon/b1.png" alt="icon" class="icon-img">
+													</div>
+													<button class="btn btn-link text-muted p-0">
+													<i class="bi bi-three-dots-vertical"></i>
+													</button>
+													</div>
+
+													<!-- Middle Row: Title -->
+													<h6 class="text-secondary fw-semibold mb-1">Total Balance</h6>
+
+													<!-- Bottom Row: Price (left) + Percentage (right) -->
+													<div class="d-flex justify-content-between align-items-center">
+													<h3 class="fw-bold mb-0">$632.000</h3>
+													<span class="badge bg-success text-white fw-semibold px-3 py-2 rounded-pill">
+												+1.29%
+												</span>
+													</div>
+												</div>
+										</div>
+									</div>
+									<div class="col-sm-3">
+										<div class="card balance-card shadow-sm border-0 rounded-4">
+												<div class="card-body">
+													<!-- Top Row: Icon + Menu -->
+													<div class="d-flex justify-content-between align-items-start mb-3">
+													<div class="icon-wrapper2 bg-light-orange rounded-circle d-flex align-items-center justify-content-center">
+														<img src="assets/img/icon/b2.png" alt="icon" class="icon-img">
+													</div>
+													<button class="btn btn-link text-muted p-0">
+														<i class="bi bi-three-dots-vertical"></i>
+													</button>
+													</div>
+
+													<!-- Middle Row: Title -->
+													<h6 class="text-secondary fw-semibold mb-1">Total Income</h6>
+
+													<!-- Bottom Row: Price (left) + Percentage (right) -->
+													<div class="d-flex justify-content-between align-items-center">
+													<h3 class="fw-bold mb-0">$592.000</h3>
+													<span class="badge bg-danger text-white fw-semibold px-3 py-2 rounded-pill">
+												+1.29%
+												</span>
+													</div>
+												</div>
+										</div>
+									</div>
+
+									<div class="col-sm-3">
+									<div class="card balance-card shadow-sm border-0 rounded-4">
+												<div class="card-body">
+													<!-- Top Row: Icon + Menu -->
+													<div class="d-flex justify-content-between align-items-start mb-3">
+													<div class="icon-wrapper3 bg-light-orange rounded-circle d-flex align-items-center justify-content-center">
+														<img src="assets/img/icon/b3.png" alt="icon" class="icon-img">
+													</div>
+													<button class="btn btn-link text-muted p-0">
+														<i class="bi bi-three-dots-vertical"></i>
+													</button>
+													</div>
+
+													<!-- Middle Row: Title -->
+													<h6 class="text-secondary fw-semibold mb-1">Total Savings</h6>
+
+													<!-- Bottom Row: Price (left) + Percentage (right) -->
+													<div class="d-flex justify-content-between align-items-center">
+													<h3 class="fw-bold mb-0">$354.000</h3>
+													<span class="badge bg-success text-white fw-semibold px-3 py-2 rounded-pill">
+												+1.29%
+												</span>
+													</div>
+												</div>
+										</div>
+									</div>
+									<div class="col-sm-3">
+										<div class="card balance-card shadow-sm border-0 rounded-4">
+												<div class="card-body">
+													<!-- Top Row: Icon + Menu -->
+													<div class="d-flex justify-content-between align-items-start mb-3">
+													<div class="icon-wrapper4 bg-light-orange rounded-circle d-flex align-items-center justify-content-center">
+														<img src="assets/img/icon/b4.png" alt="icon" class="icon-img">
+													</div>
+													<button class="btn btn-link text-muted p-0">
+														<i class="bi bi-three-dots-vertical"></i>
+													</button>
+													</div>
+
+													<!-- Middle Row: Title -->
+													<h6 class="text-secondary fw-semibold mb-1">Total Expenses</h6>
+
+													<!-- Bottom Row: Price (left) + Percentage (right) -->
+													<div class="d-flex justify-content-between align-items-center">
+													<h3 class="fw-bold mb-0">$238.000</h3>
+													<span class="badge bg-danger text-white fw-semibold px-3 py-2 rounded-pill">
+												+1.29%
+												</span>
+													</div>
+												</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-xl-12 col-xxl-12">
+							<div class="container my-3">
+  <form class="row g-2 align-items-center">
+
+    <!-- From Date -->
+    <div class="col-md-2">
+      <label class="form-label mb-0 text-muted small">From:</label>
+      <div class="input-group">
+        <!-- <p-calendar [(ngModel)]="fromDate" name="fromDate" dateFormat="dd/mm/yy" inputStyleClass="form-control"></p-calendar> -->
+      </div>
+    </div>
+
+    <!-- To Date -->
+    <div class="col-md-2">
+      <label class="form-label mb-0 text-muted small">To:</label>
+      <div class="input-group">
+        <!-- <p-calendar [(ngModel)]="toDate" name="toDate" dateFormat="dd/mm/yy" inputStyleClass="form-control"></p-calendar> -->
+      </div>
+    </div>
+
+    <!-- Category -->
+    <div class="col-md-3">
+      <select class="form-select">
+        <option selected disabled>Select Category</option>
+        <option>Sales</option>
+        <option>Marketing</option>
+        <option>Development</option>
+      </select>
+    </div>
+
+    <!-- Service -->
+    <div class="col-md-3">
+      <select class="form-select">
+        <option selected disabled>Select Service</option>
+        <option>Consulting</option>
+        <option>Support</option>
+        <option>Design</option>
+      </select>
+    </div>
+
+    <!-- Search Button -->
+    <div class="col-md-2 d-grid">
+      <button type="submit" class="btn btn-primary btn-search">
+        Search
+      </button>
+    </div>
+
+  </form>
+</div>
+
+						</div>
+					</div>
+
+					<div class="row">
+						<div class="col-12 col-md-4 col-xxl-4 d-flex order-3 order-xxl-2">
+							<div class="card flex-fill w-100">								
+								<div class="card-body px-4">
+								<div class="card">
+									<h3>Revenue by Category</h3>
+									<div id="donutChart"></div>
+								</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-12 col-md-8 col-xxl-8 d-flex order-1 order-xxl-1">
+							<div class="card flex-fill">
+								<div class="card-body d-flex">
+									<div class="align-self-center w-100">
+										<div class="card">
+											<h3>Analytics</h3>
+											<div id="barChart"></div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>		
+
+				</div>
+			</main>

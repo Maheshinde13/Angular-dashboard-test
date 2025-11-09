@@ -1,0 +1,72 @@
+/* Sidebar Wrapper */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Full height */
+  width: 260px;
+  background: #fff;
+  border-right: 1px solid #e5e5e5;
+  
+  top: 0;
+  left: 0;
+}
+
+/* Sidebar Content (scrolls only middle part) */
+.sidebar-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  
+  height: auto;
+}
+
+/* Navigation list */
+.sidebar-nav {
+  flex: 1 1 auto; /* takes remaining space */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Sidebar links */
+.sidebar-item .sidebar-link {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  color: #333;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.sidebar-item .sidebar-link:hover,
+.sidebar-item.active .sidebar-link {
+  background-color: #f0f2f5;
+  color: #007bff;
+}
+
+/* --- 👇 Fixed Footer Profile --- */
+.sidebar-footer {
+  position: sticky;
+  bottom: 0;
+  background: #f8f9fa;
+  border-top: 1px solid #e5e5e5;
+  padding: 12px 16px;
+  z-index: 10; /* stays above scroll content */
+}
+
+.sidebar-footer .avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Scrollbar customization (optional) */
+.sidebar-content::-webkit-scrollbar {
+  width: 6px;
+}
+.sidebar-content::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 4px;
+}
